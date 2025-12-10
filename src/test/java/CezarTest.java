@@ -18,4 +18,11 @@ public class CezarTest {
         String wynik = c.szyfruj();
         assertEquals("abc", wynik);
     }
+
+    @Test
+    public void testOdszyfrowanieKluczUjemny() {
+        Cezar c = new Cezar("def", -3);
+        String wynik = c.szyfruj();
+        assertEquals("abc", wynik);
+    }
 }
