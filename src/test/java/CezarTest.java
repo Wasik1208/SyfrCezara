@@ -32,4 +32,11 @@ public class CezarTest {
         String wynik = c.szyfruj();
         assertEquals("def", wynik);
     }
+
+    @Test
+    public void testSpacjaWTekscie() {
+        Cezar c = new Cezar("ab cd", 2);
+        String wynik = c.szyfruj();
+        assertEquals("cd ef", wynik);
+    }
 }
