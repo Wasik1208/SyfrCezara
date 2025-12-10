@@ -25,4 +25,11 @@ public class CezarTest {
         String wynik = c.szyfruj();
         assertEquals("abc", wynik);
     }
+
+    @Test
+    public void testKluczWiekszyNizAlfabet() {
+        Cezar c = new Cezar("abc", 29);
+        String wynik = c.szyfruj();
+        assertEquals("def", wynik);
+    }
 }
