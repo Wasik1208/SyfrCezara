@@ -11,4 +11,11 @@ public class CezarTest {
         String wynik = c.szyfruj();
         assertEquals("def", wynik);
     }
+
+    @Test
+    public void testZawijanieAlfabetu() {
+        Cezar c = new Cezar("xyz", 3);
+        String wynik = c.szyfruj();
+        assertEquals("abc", wynik);
+    }
 }
